@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICCTIRA’25 - International Conference</title>
+<style>
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f9;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #1E3C72, #0ABAB5);
+    color: white; /* main text color */
+    text-align: center;
+    padding: 25px 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3); /* subtle shadow for readability */
+}
+header h2.date {
+    color: #FF6F00; /* deep orange */
+    font-weight: 600;
+    margin: 6px 0;
+}
+
+header h2 { margin: 6px 0; font-size: 1.6rem; }
+nav {
+    margin-top: 10px;
+}
+nav a {
+    margin: 0 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #FFD700;
+    text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    gap: 20px;
+    margin: 15px;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 3;
+}
+
+/* CARD STYLE FOR SECTIONS */
+section {
+    background-color: #fff;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+section:hover { box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+section h3 {
+    color: #1E3C72;
+    text-align: center;
+    margin-bottom: 15px;
+}
+section h4 { color: #2A5298; margin-top: 15px; }
+
+/* TABLE STYLE */
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #1E3C72; padding: 10px; text-align: left; }
+th { background-color: #1E3C72; color: white; }
+tr:nth-child(even) { background-color: #f0f4f8; }
+tr:hover { background-color: #d0e4ff; }
+
+/* THEMES GRID CARDS */
+.themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+.themes-grid li {
+    background: linear-gradient(135deg, #1E3C72, #0ABAB5);
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.themes-grid li:hover {
+    background: linear-gradient(135deg, #0ABAB5, #1E3C72);
+}
+
+
+/* SIDEBAR */
+.sidebar {
+    flex: 1;
+    position: sticky;
+    top: 20px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+/* Sidebar links and buttons uniform */
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar ul li { margin: 12px 0; }
+.sidebar ul li a,
+.sidebar .button1 {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    background-color: #1E3C72;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+.sidebar ul li a:hover,
+.sidebar .button1:hover { background-color: #2A5298; color: #FFD700; }
+
+/* Buttons outside sidebar (if any) */
+.button { width: 100%; padding: 12px; margin: 12px 0; border-radius: 8px; border: none; font-weight: 600; font-size: 16px; cursor: pointer; transition: 0.3s; }
+
+/* FOOTER */
+footer {
+    background-color: #1E3C72;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .container { flex-direction: column; }
+    .sidebar { order: -1; }
+}
+
+p { line-height: 1.6; margin: 8px 0; text-align: justify; }
+ul { margin: 8px 0 8px 20px; }
+</style>
+</head>
+<body>
+
+<header>
+<h2>International Conference on Computing Technologies, Innovations and Real World Applications</h2>
+<h2>ICCTIRA’25</h2>
+<h2>Organized by Theni Kammavar Sangam College of Arts and Science</h2>
+ <h2 class="date">18th & 19th December 2025</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#departments">Departments</a>
+<a href="#committees">Committees</a>
+<a href="#speakers">Speakers</a>
+<a href="#themes">Thematic Areas</a>
+<a href="#registration">Registration</a>
+<a href="#dates">Important Dates</a>
+</nav>
+</header>
+
+<div class="container">
+<div class="main-content">
+
+<!-- About Section -->
+<section id="about">
+<h3>About Theni Kammavar Sangam College of Arts and Science</h3>
+<p>Theni Kammavar Sangam College of Arts and Science was established in 2009 with the vision of providing high-quality education to the socially and economically challenged communities of Theni district. The college is committed to fostering academic excellence, research, and holistic development among its students. To achieve this mission, the institution focuses on:</p>
+<ul>
+<li>Offering a comprehensive range of undergraduate, postgraduate, M.Phil, and Diploma courses designed to equip students with strong theoretical knowledge and practical skills.</li>
+<li>Maintaining a learner-friendly academic environment with well-ventilated classrooms, state-of-the-art laboratories, modern computer facilities, and an extensive library to support effective learning.</li>
+<li>Supporting faculty development and student success through continuous academic mentorship, research guidance, and extension activities aimed at enhancing teaching quality and student engagement.</li>
+<li>Encouraging active participation in co-curricular and extracurricular clubs and associations to promote creativity, leadership, and overall personality development.</li>
+<li>Facilitating strong industry connections and campus placements to prepare students for successful careers.</li>
+</ul>
+
+<h3>About the Conference</h3>
+<p>The International Conference on Computing Technologies, Innovations, and Real World Applications (ICCTIRA 2025) aims to bring together researchers, practitioners, industry experts, and policymakers from around the world to explore innovative computing solutions addressing pressing global challenges. Serving as a dynamic platform, the conference fosters interdisciplinary collaboration and knowledge exchange in the rapidly evolving field of computing technologies. It emphasizes the development and deployment of advanced computing technologies to solve real-world problems across diverse domains, promoting impactful research and practical applications that drive innovation and societal progress.</p>
+</section>
+
+
+<!-- Departments Section -->
+<section id="departments">
+<h3>Departments</h3>
+<p>The B.Sc. (CS&IT) and M.Sc. Computer Science programs, established in 2009 and 2012 respectively, are designed to provide a comprehensive learning pathway in computer science. The B.Sc. program focuses on imparting fundamental concepts of computing, programming, and problem-solving, while nurturing analytical thinking and technical skills to prepare students for higher education and professional opportunities. Building on this foundation, the M.Sc. program delves into advanced computing topics and research methodologies, equipping students with the core competencies needed to address evolving technological challenges and excel in research, software development, and innovation.</p>
+<p>The department of BCA was Established in 2009, aims to educate, encourage, and empower rural students by providing a strong foundation in computer applications and software development. The program focuses on practical skills and industry-relevant knowledge to prepare students for successful careers in the IT sector and beyond.</p>
+<p>The department of Mathematics established in 2009 and upgraded as a postgraduate department in 2013, the Mathematics department is committed to fostering analytical thinking, logical reasoning, and problem-solving skills among the students.</p>
+</section>
+
+<!-- Committees Section -->
+<section id="committees">
+<h3>Committees</h3>
+
+<h4>Chief Patrons</h4>
+<p>Thiru.S.Numperumalsamy, President, Theni Kammavar Sangam</p>
+<p>Thiru.B.Dhamotharan, Secretary, TKSCAS</p>
+
+<h4>Patron</h4>
+<p>Dr.R.S.Vetrivel, Principal, TKSCAS</p>
+
+<h4>Convener</h4>
+<p>Mr.A.Kottaichamy, Head & AP, CS & IT</p>
+<p>Dr.M.Gokiladevi, Head & AP, CA</p>
+<p>Dr.C.Suganya, Head & AP, Mathematics</p>
+
+<h4>Organizing Secretary</h4>
+<p>Mrs.S.Kalaiselvi, AP, CS & IT</p>
+<p>Mrs.R.Padmapriya, AP, CS & IT</p>
+<p>Mrs.M.Padmapriya, AP, Mathematics</p>
+
+<h4>Co-ordinators</h4>
+<p>Mr.K.Selvaraj, AP, CS & IT</p>
+<p>Mrs.R.Rajareka, AP, CA</p>
+
+<h4>Organizing Committee</h4>
+<p>Mrs.M.Kokila, AP, CS & IT</p>
+<p>Mr.A.Arun, AP, CS & IT</p>
+<p>Mrs.C.Annalakshmi, AP, CS & IT</p>
+<p>Mrs.J.Umamaheswari, AP, CS & IT</p>
+<p>Mrs.M.Shobika, AP, CS & IT</p>
+<p>Mrs.R.Subbulakshmi, AP, CS & IT</p>
+<p>Mr.Rathinam, Maths</p>
+<p>Mr.Vinothkumar, Maths</p>
+<p>Mrs.K.Nalambika, CA</p>
+<p>Ms.P.Mounish, CA</p>
+<p>Mrs.E.Brindha, CA</p>
+<p>Ms.S.Sowdeeswari, CA</p>
+<p>Mrs.Pandilakshmi, Maths</p>
+<p>Mrs.J.Prema, Maths</p>
+<p>Mr.Murugan, Maths</p>
+<p>Mrs.Suriyakala, Maths</p>
+
+<h4>Advisory Committee</h4>
+<p>Dr.Sherimon P.C, Arab Open University, Oman</p>
+<p>Dr.Sivakumar, CPA College, Bodinayakanur</p>
+<p>Dr.B.Sundaravadivazhagan, University of Technology & Applied Sciences, Oman</p>
+<p>Dr.S.Santhoshkumar, Alagappa University</p>
+<p>Mr.M.Paranitharan, J.P. Morgan Chase, USA</p>
+<p>Dr.K.Karthikeyan, Er.Perumal Manimekalai Eng College, Hosur</p>
+<p>Dr.P.T.Anitha, Wollega University, Ethiopia</p>
+<p>Dr.K.Maheswaran, St.Joseph College, Trichy</p>
+<p>Dr.A.Saleem Raja, University of Technology & Applied Science, Oman</p>
+<p>Dr.T.Balaji, Govt. Arts & Science College, Melur</p>
+<p>Dr.K.Kanagaraj, VIT Chennai</p>
+<p>Dr.RajeshKanna, VIT Vellore</p>
+<p>Dr.Gopi Ramasamy, Christ University, Bangalore</p>
+</section>
+
+<!-- Speakers Section -->
+<section id="speakers">
+<h3>Speakers</h3>
+<p>Dr.Sakkaravarthi Ramanathan, Vanier College, Montreal, Canada.</p>
+<p>Dr.RajeshKanna, Assistant Professor, Department of Computer Science, Christ University, Bangalore.</p>
+<p>Dr.K.Karthikeyan, Associate Professor, Er.Perumal Manimekalai Engineering College, Hosur.</p>
+<p>Dr.Jaya, Singapore University of Technology & Design</p>
+</section>
+
+<!-- Thematic Areas -->
+<section id="themes">
+<h3>Thematic Areas</h3>
+<div class="themes-grid">
+<ul>
+<li>Artificial Intelligence</li>
+<li>Blockchain Applications</li>
+<li>Machine Learning</li>
+<li>Explainable AI (XAI)</li>
+<li>Generative AI</li>
+<li>Big Data Technologies</li>
+<li>IoT Architecture</li>
+<li>Cloud/Edge/Fog Computing</li>
+<li>Pattern Recognition</li>
+<li>5G/6G Networks</li>
+<li>IoT Communication</li>
+<li>Industrial Automation</li>
+<li>Human-Robot Interaction</li>
+<li>FinTech & LegalTech</li>
+<li>Mathematical Modeling in AI</li>
+<li>Computational Geometry</li>
+</ul>
+<ul>
+<li>Cryptography</li>
+<li>AI for Cyber Threat Detection</li>
+<li>Deep Learning</li>
+<li>Reinforcement Learning</li>
+<li>Data Analytics & Visualization</li>
+<li>Statistical Computing</li>
+<li>Embedded AI</li>
+<li>Grid and Cluster Computing</li>
+<li>Agile Development</li>
+<li>Wireless Sensor Networks</li>
+<li>Intelligent Robotics</li>
+<li>AI in Control Systems</li>
+<li>AI in Healthcare</li>
+<li>Sustainable & Green Computing</li>
+<li>Fuzzy Logic</li>
+<li>Topological Data Analysis</li>
+</ul>
+</div>
+</section>
+<section id="Submission Guidelines">
+<h3>Submission Guidelines</h3>
+<h4>General Guidelines</h4>
+<p>
+The authors are inviting to submit their unpublished original Research article to this conference.<br>
+The author must give the decalartion that the submitted paper never before publish or under review in any journal or conference<br> 
+The authors may be researchers, academicians, industry experts, and research scholars are invite to publish their research article in this Conference<br>
+Author can submit more than one paper<br>
+Only five athors are permitted per paper<br>
+The official conference language for all papers and presentation should be in English.<br>
+The research article must include a clear indication of the purpose of paper, major results and key references.<br>
+Any one or all author(s) of registered paper must present their original research work on day of the conference<br>
+The authors are advised that prior to check for plagiarism before submission from licensed plagiarism softwares like Turnitin/iAuthenticate etc.<br>
+The similarity content should not exceed 15% <br>
+The authors are strictly prepare the paper according to the following format for both SLOT I and SLOT II while submitting paper for publication<br></p>
+<h4>Guidelines to prepare Manuscript</h4>
+<p>
+Manuscript should be in A4 size, Single Column and follow APA Style <br>
+Manuscript should be minimum of 6 pages and maximum of 10 pages approximately, including tables, graphs, charts and References.<br>
+Manuscript text should be Times New Roman, Main Text: 10 point and justified, line space 1.5point Quotations: 9 point, indented 0.5cm left and right<br> 
+Manuscript Title: 16 point, centred Author's Name: 16 point, centred Secondary Headings: 12 point, centred in bold Footnotes: 9 point and justified<br>
+Manuscript margins: Top: 2.5cm Bottom: 1.5cm Left: 2.1cm Right: 2.1cm Header: 1.5cm Footer: 0 <br>
+The first page of the manuscript should have the title of the papers, name of the author(s), affiliation, and E-Mail address<br>
+Please do not indicate author name, affiliation, or any other such information in the manuscript elsewhere.<br>
+The abstract in the manuscript should have of 300 to 400 words<br>
+There will be minimum 3 to 5 keywords allowed<br>
+References should be arranged in alphabetical order<br>
+Authors are strictly informed that upload only word document<br>
+</p>
+</section>
+<section id="Peer Review Process">
+<h3>Peer Review Process</h3>
+<p>
+	Authors must submit their papers according to the conference's specified format and guidelines by a designated deadline.<br>
+	Submitted papers may undergo an initial review for adherence to submission guidelines by the Conference Editor, relevance to the conference theme, and overall quality. Papers that don't meet basic criteria may be desk-rejected.<br>
+	The paper prior to review should be checked for plagiarism from licensed plagiarism softwares like Turnitin/iAuthenticate etc. The similarity content should not exceed 15%<br>
+	Papers that pass the initial screening are assigned to reviewers who are experts in the relevant field. Reviewers are often selected based on their expertise and familiarity with the topic.<br>
+	The conference follow the double-blind review process, meaning both the authors and reviewers remain anonymous to each other to ensure impartiality<br>
+	Reviewers evaluate submissions based on defined criteria, which may include originality, significance, methodology, clarity, and relevance to the conference.<br>
+	Reviewers provide detailed feedback, suggesting revisions and improvements. They may recommend acceptance, major/minor revisions, or rejection of the paper.<br>
+	The conference Editor review the feedback and make final decisions regarding each submission. Authors are then notified of the decision.<br>
+	If a paper is conditionally accepted (requiring revisions), authors must make the necessary changes and resubmit by a given deadline for further review.<br>
+	Papers that are accepted (with or without revisions) are included in the conference program and published in conference proceedings, if applicable.
+</p>
+</section>
+<section id="Plagiarism Policy">
+<h3>Plagiarism Policy</h3>
+
+<p>
+	All submitted papers must represent original work and should not have been published in any conference/journal or simultaneously submitted elsewhere. The use of another's ideas, words, data, or anywork without proper attribution constitutes plagiarism and is strictly prohibited.</li><br>
+	Submissions will be screened using plagiarism detection licensed software like Turnitin/iAuthenticate etc. The similarity content should not exceed 15%. Any submission found to contain plagiarized content may be rejected without review.</li><br>
+	We encourage authors to familiarize themselves with ethical writing practices and to cite sources accurately. By submitting your work, you affirm that it adheres to these guidelines.</li><br>
+</p>
+
+</section>
+<section id="Publication">
+<h3>Publication</h3>
+<p>The Conference ICCTIRA'25 papers are published in <strong>Scoups Indexed journals </strong> </p>
+<p>Registered Authors can receive <strong>eBook and eCertificate</strong></p>
+</section>
+
+<!-- Registration -->
+<section id="registration">
+<h3>Registration</h3>
+<p>Participants are requested to register using the Google Form after paying the conference registration fee as per the acceptance notification. Charges include conference participation and eCertificate; publication charges are covered separately.</p>
+<table>
+<tr>
+<th>Category</th>
+<th>Early Registration</th>
+<th>Normal Registration</th>
+<th>Late Registration</th>
+</tr>
+<tr>
+<td>Academician</td>
+<td>INR 1500 / 20 USD</td>
+<td>INR 2000 / 25 USD</td>
+<td>INR 2500 / 30 USD</td>
+</tr>
+<tr>
+<td>Industry Professional</td>
+<td>INR 2000 / 25 USD</td>
+<td>INR 2500 / 30 USD</td>
+<td>INR 3000 / 35 USD</td>
+</tr>
+<tr>
+<td>Research Scholar</td>
+<td>INR 2000 / 25 USD</td>
+<td>INR 2500 / 30 USD</td>
+<td>INR 3000 / 35 USD</td>
+</tr>
+</table>
+<p>Note:</p>
+<p> INR - Indian Rupee for Indian Author and USD - US Dollars for Foriegn Author</p>
+<p> Once conference charges paid, they will not be refunded and can't be adujsted with another author paper </p>	
+
+	<p style="margin-top: 30px;"><b>Bank Details</b></p>
+	<table>
+	    <tr>
+	        <td><p>Name of the Account</p></td>
+	        <td><p>Scienctific Explore Publications</p></td>
+	    </tr>
+	    <tr>
+	        <td><p>Account Number</p></td>
+	        <td><p></p></td>
+	    </tr>
+	    <tr>
+	        <td><p>Name of the Bank</p></td>
+	        <td><p>BANK OF INDIA</p></td>
+	    </tr>
+	    <tr>
+	       <td><p>IFSC Code</p></td>
+	        <td><p></p></td>
+	    </tr>
+	    <tr>
+	        <td><p>NAME</p></td>
+	        <td><p></p></td>
+	    </tr>
+	   </table>
+
+    </a>
+		
+</section>
+
+<!-- Important Dates -->
+<section id="dates">
+<h3>Important Dates</h3>
+<p>Paper Submission Deadline: 30th November 2025</p>
+<p>Acceptance Notification: 10th December 2025</p>
+<p>Camera-Ready Submission: 15th December 2025</p>
+<p>Conference Dates: 18th & 19th December 2025</p>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+<h3>Contact Us</h3>
+<p><b>General Conference Chair</b><br>
+Theni Kammavar Sangam College of Arts and Science<br>
+Theni – 625 531, Tamil Nadu, India<br>
+icctira2025@gmail.com<br>
++91-9940253236</p>
+</section>
+
+</div>
+
+<!-- Sidebar -->
+ <div class="sidebar">
+        <ul>
+            <li><a href="#Submission Guidelines">Submission Guidelines</a></li>
+            <li><a href="#themes">Topics</a></li>
+	    <li><a href="#Publication">Publication</a></li>
+	    <li><a href="#registration">Conference Charges</a></li>
+	    <li><a href="#Peer Review Process">Peer Review Process</a></li>
+            <li><a href="#Plagiarism Policy">Plagiarism Policy</a></li>
+	</ul>
+
+<a href="https://easychair.org/conferences/"><button class="button button1">Submit a Paper</button></a>
+<a href="https://forms.gle/ekn2J4aeD6GHXJv66"><button class="button button1">Registration Form</button></a>
+</div>
+
+</div>
+
+<footer>
+<p>&copy; ICCTIRA-2025. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
